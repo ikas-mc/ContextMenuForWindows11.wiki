@@ -1,2 +1,98 @@
+This app read the menu config files from the app's localdata folder then create the context menu
 
-Help
+The menu config use json format
+
+## manager ui
+1. The left panel is used to add menus and view the menu list.the folder button is used to open config folder
+2. The right panel is used to edit menu selected
+3. click add and edit then save
+
+<img src="https://user-images.githubusercontent.com/65895428/138751496-d6e41cf7-8e5c-4d1f-b219-7a980ee47444.png" width=600>   
+
+As shown in the picture, it adds a menu: Open the file with Notepad
+
+## variable 
+```
+ {path}  absolute address of the right-clicked file or folder
+ {name}  file name (version>=1.1.2.0)
+```
+If the path has spaces   
+Generally use **"{path}"**   
+But if the parameter needs to contain quotation marks, then use **\\"{path}\\"**   
+
+Other special needs can be tested by yourself 
+
+## menu name
+you can modify menu name in manager ui 
+
+<img src="https://user-images.githubusercontent.com/65895428/138755326-e1255309-2034-46b8-8ed3-e2d11b9449f1.png" width=600>
+
+
+## icon
+
+### use icon from exe or dll
+
+```
+"C:\Program Files\7-Zip\7zFM.exe",0
+
+C:\WINDOWS\System32\SHELL32.dll,196
+```
+note:
+change a folder icon and open desktop.ini(hidden) in the folder to find the index number
+https://support.microsoft.com/en-us/topic/cannot-change-the-default-folder-icons-in-windows-explorer-db49e15d-d95a-bc68-9947-e3ec296f4514
+###  use icon file
+```
+"C:\Users\user\icons\icon.ico"
+```
+
+
+## extension and folder match
+
+### match extensions
+```
+# match extensions
+.apk .apkx .mapk
+
+# *  match all
+*
+```
+
+### match  folder
+check checkbox to match
+
+<img src="https://user-images.githubusercontent.com/65895428/140028429-735f7fc4-d16f-4e55-afaf-fabedbdef84b.png" width=600>
+
+
+
+## cache
+cache is used to reduce the slow loading caused by file io   
+The cache needs to be manually built each time
+
+<img src="https://user-images.githubusercontent.com/65895428/143764078-9b791efa-62d7-432c-9dd1-fc276e9af832.png" width=600>
+
+?: see tip and cache time
+🔁:build cache
+x: clear cache to disable cache
+
+
+## more sample 
+https://github.com/ikas-mc/ContextMenuForWindows11/tree/main/menuSample
+
+
+## menu config file sample
+```
+{
+    "title":"open with  7zFM",
+    "exe":"\"C:\\Program Files\\7-Zip\\7zFM.exe\"",
+    "param":"\"{path}\"",
+    "icon":"\"C:\\Program Files\\7-Zip\\7zFM.exe\",0",
+    "acceptExts":".zip .7z .rar .exe .iso",
+    "acceptDirectory":false
+}
+```
+
+## config files folder
+```
+C:\Users\yourname\AppData\Local\Packages\{appId}\LocalState\custom_commands   
+```
+If you need to back up, just copy all the files here to a safe folder.

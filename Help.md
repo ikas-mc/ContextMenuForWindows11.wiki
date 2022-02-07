@@ -13,8 +13,9 @@ As shown in the picture, it adds a menu: Open the file with Notepad
 
 ## variable 
 ```
- {path}  absolute address of the right-clicked file or folder
- {name}  file name (version>=1.1.2.0)
+ {path}  absolute address of the right-clicked file or folder   
+ {name}  file name (version>=1.1.2.0)   
+ {parent}  file parent(version>=1.6.0.0)
 ```
 If the path has spaces   
 Generally use **"{path}"**   
@@ -60,9 +61,69 @@ https://support.microsoft.com/en-us/topic/cannot-change-the-default-folder-icons
 ### match  folder
 check checkbox to match
 
-<img src="https://user-images.githubusercontent.com/65895428/140028429-735f7fc4-d16f-4e55-afaf-fabedbdef84b.png" width=600>
+<img src="https://user-images.githubusercontent.com/65895428/140028429-735f7fc4-d16f-4e55-afaf-fabedbdef84b.png" width=600>   
+
+## Multiple Files
+
+<img src="https://user-images.githubusercontent.com/65895428/152789148-fc5bc8c2-4ab5-45b3-9645-d2c9c520b4dc.png" width=600>   
+
+All file paths are concatenated together and provided as {path}   
+
+### Path delimiter   
+
+``` 
+two files : path1.txt  path2.txt 
+delimiter : ,
+result path : "path1","path2" 
+```
+note:
+Every path will be surrounded by quotes
+
+### Param
+When multiple files are selected, the [Param] may be different   
+so the [Param] can be overwritten here
+
+Typically:
+```
+single file : "{path}"
+multiple files : {path}
+```
+
+### sample 
+
+```
+Exe:
+"C:\\Program Files\\7-Zip\\7zG.exe"
+
+Param:
+a -ad  "{parent}\{name}.7z"   "{path}"
+
+[Multiple Files] Match Multiple Files:
+true
+
+[Multiple Files] Path Delimiter: (space!!!)
+ 
+[Multiple Files] Param:
+a -ad "{parent}\files.7z" {path}
+
+```
 
 
+```json
+
+{
+    "title":"add to 7z",
+    "exe":"\"C:\\Program Files\\7-Zip\\7zG.exe\"",
+    "param":"a -ad  \"{parent}\\{name}.7z\"   \"{path}\"",
+    "icon":"",
+    "acceptExts":"",
+    "acceptDirectory":true,
+    "acceptMultipleFiles":true,
+    "pathDelimiter":" ",
+    "paramForMultipleFiles":"a -ad \"{parent}\\files.7z\" {path}"
+}
+
+```
 
 ## cache
 cache is used to reduce the slow loading caused by file io   
@@ -73,6 +134,9 @@ The cache needs to be manually built each time
 ?: see tip and cache time
 🔁:build cache
 x: clear cache to disable cache
+
+## debug helper
+use customeContextMenuDebug.exe to show param
 
 
 ## more sample 

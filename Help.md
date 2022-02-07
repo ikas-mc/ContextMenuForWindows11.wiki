@@ -107,23 +107,7 @@ true
 a -ad "{parent}\files.7z" {path}
 
 ```
-
-
-```json
-
-{
-    "title":"add to 7z",
-    "exe":"\"C:\\Program Files\\7-Zip\\7zG.exe\"",
-    "param":"a -ad  \"{parent}\\{name}.7z\"   \"{path}\"",
-    "icon":"",
-    "acceptExts":"",
-    "acceptDirectory":true,
-    "acceptMultipleFiles":true,
-    "pathDelimiter":" ",
-    "paramForMultipleFiles":"a -ad \"{parent}\\files.7z\" {path}"
-}
-
-```
+https://github.com/ikas-mc/ContextMenuForWindows11/blob/dev-multiple/menuSample/15.add%20to%207z.json
 
 ## cache
 cache is used to reduce the slow loading caused by file io   
@@ -137,7 +121,7 @@ x: clear cache to disable cache
 
 ## debug helper
 use customeContextMenuDebug.exe to show param
-
+https://github.com/ikas-mc/ContextMenuForWindows11/blob/dev-multiple/menuSample/16.debug.json
 
 ## more sample 
 https://github.com/ikas-mc/ContextMenuForWindows11/tree/main/menuSample

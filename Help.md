@@ -91,6 +91,8 @@ multiple files : {path}
 
 ### sample 
 
+add files to 7z archive 
+
 ```
 Exe:
 "C:\\Program Files\\7-Zip\\7zG.exe"
@@ -108,6 +110,16 @@ a -ad "{parent}\files.7z" {path}
 
 ```
 https://github.com/ikas-mc/ContextMenuForWindows11/blob/dev-multiple/menuSample/15.add%20to%207z.json
+
+#### about path in Param
+
+First of all, when the path contains spaces,7z requires quoted path
+
+When only one file is selected,  By default, the path will not be quoted , We must add quotes manually    
+Param: **"{path}"**
+
+When multiple files are selected, quotes are added to each path by default , We don't need to add quotes manually , we must override the [Param]       
+[Multiple Files] Param: **{path}**
 
 ## cache
 cache is used to reduce the slow loading caused by file io   

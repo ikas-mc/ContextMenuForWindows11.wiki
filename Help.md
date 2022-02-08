@@ -2,7 +2,7 @@ This app read the menu config files from the app's localdata folder then create 
 
 The menu config use json format
 
-## manager ui
+## Manager UI
 1. The left panel is used to add menus and view the menu list.the folder button is used to open config folder
 2. The right panel is used to edit menu selected
 3. click add and edit then save
@@ -11,11 +11,11 @@ The menu config use json format
 
 As shown in the picture, it adds a menu: Open the file with Notepad
 
-## variable 
+## Variable 
 ```
  {path}  absolute address of the right-clicked file or folder   
  {name}  file name (version>=1.1.2.0)   
- {parent}  file parent(version>=1.6.0.0)
+ {parent}  file parent(version>=1.9.0.0)
 ```
 If the path has spaces   
 Generally use **"{path}"**   
@@ -23,13 +23,13 @@ But if the parameter needs to contain quotation marks, then use **\\"{path}\\"**
 
 Other special needs can be tested by yourself 
 
-## menu name
+## Menu Name
 you can modify menu name in manager ui 
 
 <img src="https://user-images.githubusercontent.com/65895428/138755326-e1255309-2034-46b8-8ed3-e2d11b9449f1.png" width=600>
 
 
-## icon
+## Menu Icon
 
 ### use icon from exe or dll
 
@@ -47,18 +47,18 @@ https://support.microsoft.com/en-us/topic/cannot-change-the-default-folder-icons
 ```
 
 
-## extension and folder match
+## Extension and Folder match
 
-### match extensions
+### Match  Extensions
 ```
-# match extensions
+# match file extensions
 .apk .apkx .mapk
 
 # *  match all
 *
 ```
 
-### match  folder
+### Match  Folder
 check checkbox to match
 
 <img src="https://user-images.githubusercontent.com/65895428/140028429-735f7fc4-d16f-4e55-afaf-fabedbdef84b.png" width=600>   
@@ -89,7 +89,7 @@ single file : "{path}"
 multiple files : {path}
 ```
 
-### sample 
+### Sample
 
 add files to 7z archive 
 
@@ -121,7 +121,7 @@ Param: **"{path}"**
 When multiple files are selected, quotes are added to each path by default , We don't need to add quotes manually , we must override the [Param]       
 [Multiple Files] Param: **{path}**
 
-## cache
+## Menu Cache
 cache is used to reduce the slow loading caused by file io   
 The cache needs to be manually built each time
 
@@ -131,15 +131,16 @@ The cache needs to be manually built each time
 🔁:build cache
 x: clear cache to disable cache
 
-## debug helper
-use customeContextMenuDebug.exe to show param
+## Debug Helper
+use customeContextMenuDebug.exe to show param   
+see json:   
 https://github.com/ikas-mc/ContextMenuForWindows11/blob/dev-multiple/menuSample/16.debug.json
 
-## more sample 
+## More Menu sample 
 https://github.com/ikas-mc/ContextMenuForWindows11/tree/main/menuSample
 
 
-## menu config file sample
+## Menu Config File Sample
 ```
 {
     "title":"open with  7zFM",
@@ -151,7 +152,7 @@ https://github.com/ikas-mc/ContextMenuForWindows11/tree/main/menuSample
 }
 ```
 
-## config files folder
+## Menu Config Files Folder
 ```
 C:\Users\yourname\AppData\Local\Packages\{appId}\LocalState\custom_commands   
 ```

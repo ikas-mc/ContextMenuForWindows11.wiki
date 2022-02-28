@@ -70,12 +70,13 @@ Two modes are supported
 - JOIN  _execute [exe] only once_
 
 ## Multiple Files EACH Mode 
-<img src="https://user-images.githubusercontent.com/65895428/155985015-1bef0071-20f7-4e41-9326-8489d3683969.png" width=600> 
+<img src="https://user-images.githubusercontent.com/65895428/155985015-1bef0071-20f7-4e41-9326-8489d3683969.png" width=600>
+    
 For each file,pass [param] to [exe], same as single file
 
 ## Multiple Files JOIN Mode 
-<img src="https://user-images.githubusercontent.com/65895428/155985025-77ccff31-c503-4958-93a8-26fcfbe154e2.png" width=600>   
-
+<img src="https://user-images.githubusercontent.com/65895428/155985025-77ccff31-c503-4958-93a8-26fcfbe154e2.png" width=600>
+  
 All paths will be connected according to the configuration,then as {path}
   
 ### Path delimiter   

@@ -65,14 +65,24 @@ check checkbox to match
 
 ## Multiple Files
 
-<img src="https://user-images.githubusercontent.com/65895428/152789148-fc5bc8c2-4ab5-45b3-9645-d2c9c520b4dc.png" width=600>   
+Two modes are supported
+- EACH  _execute [exe] on each path_
+- JOIN  _execute [exe] only once_
 
-All file paths are concatenated together and provided as {path}   
+## Multiple Files EACH Mode 
+<img src="https://user-images.githubusercontent.com/65895428/155985015-1bef0071-20f7-4e41-9326-8489d3683969.png" width=600> 
+For each file,pass [param] to [exe], same as single file
 
+## Multiple Files JOIN Mode 
+<img src="https://user-images.githubusercontent.com/65895428/155985025-77ccff31-c503-4958-93a8-26fcfbe154e2.png" width=600>   
+
+All paths will be connected according to the configuration,then as {path}
+  
 ### Path delimiter   
 
+If 2 files are selected: path1.txt  path2.txt 
+
 ``` 
-two files : path1.txt  path2.txt 
 delimiter : ,
 result path : "path1","path2" 
 ```
@@ -101,7 +111,7 @@ Param:
 a -ad  "{parent}\{name}.7z"   "{path}"
 
 [Multiple Files] Match Multiple Files:
-true
+- JOIN
 
 [Multiple Files] Path Delimiter: (space!!!)
  

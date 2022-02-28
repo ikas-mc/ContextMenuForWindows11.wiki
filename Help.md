@@ -69,6 +69,9 @@ Two modes are supported
 - EACH  _execute [exe] on each path_
 - JOIN  _execute [exe] only once_
 
+note:   
+**When [Multiple Files] is turned on, extension matching and folder matching are ignored**
+
 ## Multiple Files EACH Mode 
 <img src="https://user-images.githubusercontent.com/65895428/155985015-1bef0071-20f7-4e41-9326-8489d3683969.png" width=600>
     

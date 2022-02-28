@@ -120,7 +120,7 @@ a -ad  "{parent}\{name}.7z"   "{path}"
 a -ad "{parent}\files.7z" {path}
 
 ```
-https://github.com/ikas-mc/ContextMenuForWindows11/blob/dev-multiple/menuSample/15.add%20to%207z.json
+https://github.com/ikas-mc/ContextMenuForWindows11/blob/main/menuSample/15.add%20to%207z.json
 
 #### about path in Param
 

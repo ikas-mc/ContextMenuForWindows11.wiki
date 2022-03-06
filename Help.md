@@ -1,11 +1,19 @@
-This app read the menu config files from the app's localdata folder then create the context menu
+This app can add custom context menu for windows11   
 
-The menu config use json format
+The custom menus uses json files and  stored in app's localdata folder
 
 ## Manager UI
-1. The left panel is used to add menus and view the menu list.the folder button is used to open config folder
-2. The right panel is used to edit menu selected
-3. click add and edit then save
+###  Left panel: Menu  List
+- add button : add a menu
+- refresh button : refresh menus
+- open folder button :  open menu files folder
+- cache button  : build and clean cache button 
+###  Right Panel: Menu Details 
+
+- save button : save menu
+- delete button : delete menu
+- open file button : open menu config file
+- setting button : set custom menu title
 
 <img src="https://user-images.githubusercontent.com/65895428/138751496-d6e41cf7-8e5c-4d1f-b219-7a980ee47444.png" width=600>   
 

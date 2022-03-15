@@ -7,7 +7,7 @@ The custom menus use json files and stored in app's localdata folder
 - add button: add a menu
 - refresh button: refresh menus
 - open folder button:  open menu files folder
-- cache button : build and clean cache button 
+- cache button: build and clean cache button 
 ### Right Panel: Menu Details 
 
 - save button: save menu
@@ -95,7 +95,7 @@ All paths will be connected according to the configuration,then as {path}
 If 2 files are selected: path1.txt path2.txt 
 
 ``` 
-delimiter:,
+delimiter: ,
 result path: "path1","path2" 
 ```
 note:
@@ -137,10 +137,10 @@ https://github.com/ikas-mc/ContextMenuForWindows11/blob/main/menuSample/15.add%2
 
 First of all, when the path contains spaces,7z requires quoted path
 
-When only one file is selected, By default, the path will not be quoted, We must add quotes manually    
+When only one file is selected, by default, the path will not be quoted, we must add quotes manually    
 Param: **"{path}"**
 
-When multiple files are selected, quotes are added to each path by default, We don't need to add quotes manually, we must override the [Param]       
+When multiple files are selected, quotes are added to each path by default, we don't need to add quotes manually, we must override the [Param]       
 [Multiple Files] Param: **{path}**
 
 ## Menu Cache

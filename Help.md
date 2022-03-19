@@ -145,7 +145,7 @@ When multiple files are selected, quotes are added to each path by default, we d
 
 ## Menu Cache
 cache is used to reduce the slow loading caused by file io   
-The cache needs to be manually built each time
+The cache needs to be built manually each time
 
 <img src="https://user-images.githubusercontent.com/65895428/143764078-9b791efa-62d7-432c-9dd1-fc276e9af832.png" width=600>
 

@@ -32,14 +32,17 @@ But if the parameter needs to contain quotation marks, then use **\\"{path}\\"**
 Other special needs can be tested by yourself 
 
 ## Menu Name
-you can modify menu name in manager ui 
+The name displayed in the windows context menu
 
 <img src="https://user-images.githubusercontent.com/65895428/138755326-e1255309-2034-46b8-8ed3-e2d11b9449f1.png" width=600>
+
+## Menu Order
+For menu sorting, you can configure the appropriate value for each menu
 
 
 ## Menu Icon
 
-### use icon from exe or dll
+- ### use icon from exe or dll
 
 ```
 "C:\Program Files\7-Zip\7zFM.exe",0
@@ -49,27 +52,27 @@ C:\WINDOWS\System32\SHELL32.dll,196
 note:
 change a folder icon and open desktop.ini(hidden) in the folder to find the index number
 https://support.microsoft.com/en-us/topic/cannot-change-the-default-folder-icons-in-windows-explorer-db49e15d-d95a-bc68-9947-e3ec296f4514
-### use icon file
+- ### use icon file
 ```
 "C:\Users\user\icons\icon.ico"
 ```
 
 
-## Extension and Folder match
+## Match File
+check checkbox and set extensions  to match
 
-### Match Extensions
+### Extensions
+- match file extensions
 ```
-# Match file extensions
 .apk .apkx .mapk
-
-# * match all
+```
+- match all
+```
 *
 ```
 
-### Match Folder
+## Match Folder
 check checkbox to match
-
-<img src="https://user-images.githubusercontent.com/65895428/140028429-735f7fc4-d16f-4e55-afaf-fabedbdef84b.png" width=600>   
 
 ## Multiple Files
 
@@ -144,14 +147,9 @@ When multiple files are selected, quotes are added to each path by default, we d
 [Multiple Files] Param: **{path}**
 
 ## Menu Cache
-cache is used to reduce the slow loading caused by file io   
-The cache needs to be built manually each time
-
-<img src="https://user-images.githubusercontent.com/65895428/143764078-9b791efa-62d7-432c-9dd1-fc276e9af832.png" width=600>
-
+cache is used to reduce the slow loading caused by file io
 ?: see tip and cache time
-🔁: build cache
-x: clear cache to disable cache
+
 
 ## Debug Helper
 use customeContextMenuDebug.exe to show param   

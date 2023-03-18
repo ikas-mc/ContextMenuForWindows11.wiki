@@ -72,6 +72,9 @@ check checkbox and set extensions  to match
 ```
 
 ## Match Folder
+
+show the menu when selecting a folder
+
 check checkbox to match
 
 ## Multiple Files

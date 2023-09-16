@@ -15,7 +15,6 @@ The custom menus use json files and stored in app's localdata folder
 - open file button: open menu config file
 - setting button: set custom menu title
 
-<img src="https://user-images.githubusercontent.com/65895428/138751496-d6e41cf7-8e5c-4d1f-b219-7a980ee47444.png" width=600>   
 
 As shown in the picture, it adds a menu: Open the file with Notepad
 
@@ -31,10 +30,9 @@ But if the parameter needs to contain quotation marks, then use **\\"{path}\\"**
 
 Other special needs can be tested by yourself 
 
-## Menu Name
-The name displayed in the windows context menu
-
-<img src="https://user-images.githubusercontent.com/65895428/138755326-e1255309-2034-46b8-8ed3-e2d11b9449f1.png" width=600>
+## Menu Title
+Setting page
+change menu title
 
 ## Menu Order
 For menu sorting, you can configure the appropriate value for each menu
@@ -59,7 +57,6 @@ https://support.microsoft.com/en-us/topic/cannot-change-the-default-folder-icons
 
 
 ## Match File
-check checkbox and set extensions  to match
 
 ### Extensions
 - match file extensions

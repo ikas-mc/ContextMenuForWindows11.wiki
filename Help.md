@@ -31,8 +31,8 @@ But if the parameter needs to contain quotation marks, then use **\\"{path}\\"**
 Other special needs can be tested by yourself 
 
 ## Menu Title
-Setting page
-change menu title
+
+Menu title
 
 ## Menu Order
 For menu sorting, you can configure the appropriate value for each menu

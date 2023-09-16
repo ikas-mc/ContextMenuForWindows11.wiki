@@ -71,6 +71,14 @@ check checkbox and set extensions  to match
 *
 ```
 
+### Regex 
+- Regex for file name
+```
+.+?\.txt
+```
+debug regex :https://regex101.com
+
+
 ## Match Folder
 
 show the menu when selecting a folder

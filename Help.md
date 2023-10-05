@@ -21,8 +21,9 @@ As shown in the picture, it adds a menu: Open the file with Notepad
 ## Variable 
 ```
  {path} absolute address of the right-clicked file or folder   
- {name} file name (version>=1.1.2.0)   
  {parent} file parent(version>=1.9.0.0)
+
+ {name} file name (version>=1.1.2.0)  single file only 
 ```
 If the path has spaces   
 Generally, use **"{path}"**   

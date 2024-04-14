@@ -1,6 +1,7 @@
 ### Download package
 
-ContextMenuCustom-CMC_ANY-x64 
+ContextMenuCustom-CMC_ANY-x64    
+Min Version : 5.0.0.0
 
 ### Package editor   
 https://learn.microsoft.com/en-us/windows/msix/packaging-tool/package-editor

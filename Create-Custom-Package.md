@@ -89,3 +89,21 @@ modify 1~5
 
 ### certificate for signing
 https://learn.microsoft.com/en-us/windows/msix/package/create-certificate-package-signing
+```powershell
+
+#-Subject "CN=CMC-DEV" 
+#-FriendlyName "cmc-dev"
+New-SelfSignedCertificate -Type Custom -Subject "CN=CMC-DEV" -KeyUsage DigitalSignature -FriendlyName "cmc-dev" -CertStoreLocation "Cert:\CurrentUser\My" -TextExtension @("2.5.29.37={text}1.3.6.1.5.5.7.3.3", "2.5.29.19={text}")
+
+
+Thumbprint                                Subject
+----------                                -------
+79F6CCA60D36A57C8672197D0DA0B6071A40AEB0  CN=CMC-DEV
+
+# -String xxxxxxxxxx 
+# Cert:\CurrentUser\My\{Thumbprint}
+# -FilePath f:/test.pfx
+$password = ConvertTo-SecureString -String xxxxxxxxxx -Force -AsPlainText
+Export-PfxCertificate -cert "Cert:\CurrentUser\My\79F6CCA60D36A57C8672197D0DA0B6071A40AEB0" -FilePath f:/test.pfx -Password $password
+
+```

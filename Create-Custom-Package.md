@@ -9,7 +9,7 @@ https://learn.microsoft.com/en-us/windows/msix/packaging-tool/package-editor
 
 ### Manifest file
 
-modify 1~5
+change all 1~5 
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>

@@ -20,24 +20,22 @@ As shown in the picture, it adds a menu: Open the file with Notepad
 
 ## Variable 
 ```
- {path} absolute address of the right-clicked file or folder   
- {parent} file parent(version>=1.9.0.0)
+ {path} file absolute path
+ {parent} file parent
 
- {name} file name (version>=1.1.2.0)  single file only 
+ #single file only 
+ {name} file name 
+ {nameNoExt} file name without extension, version >=5.0
+ {extension} file extension, version >=5.0
 ```
-If the path has spaces   
-Generally, use **"{path}"**   
-But if the parameter needs to contain quotation marks, then use **\\"{path}\\"**   
-
-Other special needs can be tested by yourself 
 
 ## Menu Title
 
 Menu title
 
 ## Menu Order
-For menu sorting, you can configure the appropriate value for each menu
 
+For menu sorting
 
 ## Menu Icon
 
@@ -59,14 +57,18 @@ https://support.microsoft.com/en-us/topic/cannot-change-the-default-folder-icons
 
 ## Match File
 
-### Extensions
-- match file extensions
+### All (v5.0+)
+
+match all file (not folder)
+
+### Extension Like 
+
+contains file extension
+
 ```
-.apk .apkx .mapk
-```
-- match all
-```
-*
+*            : all
+.apkx .mapk  : xx.apk or xxx.apkx
+empty        : all
 ```
 
 ### Regex 
@@ -76,12 +78,28 @@ https://support.microsoft.com/en-us/topic/cannot-change-the-default-folder-icons
 ```
 debug regex :https://regex101.com
 
+### Extension List (v5.0+)
+
+must use | as delimiter   
+
+```
+.apkx|.apk   : xxx.apkx or xxx.apk
+.cpp|.java   : xx.java or xx.cpp
+```
 
 ## Match Folder
 
-show the menu when selecting a folder
+match all directory(v1.0-v4.0)
 
-check checkbox to match
+directory/desktop/directory background (v5.0+)
+
+### directory
+right click on directory only
+### desktop
+right click on desktop (right click on the explorer left tree desktop : bug)
+### background 
+right click on directory background
+
 
 ## Multiple Files
 

@@ -1,6 +1,6 @@
 archiver
 ```
-.7z|.zip|.rar|.gz|.tar|.appx|.apk|.iso|.msixbundle|.msix|.appx|.appxbundle
+.7z|.zip|.rar|.gz|.tar|.appx|.apk|.iso|.msixbundle|.msix|.appx|.appxbundle|.cab
 ```
 
 image

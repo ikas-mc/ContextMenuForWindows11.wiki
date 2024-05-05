@@ -79,3 +79,4 @@ https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/available
 TODO
 Share translated json
 
+[zh-CN.json](https://github.com/ikas-mc/ContextMenuForWindows11/files/15212598/zh-CN.json)

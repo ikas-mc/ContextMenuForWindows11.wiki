@@ -66,7 +66,7 @@ Translate the value of json into Xx
 2. Copy language json to folder
 3. App Settings > App Language > Reload Button
 4. App Settings > App Language > Select
-
+5. **Restart App**
 
 # Language List
 TODO

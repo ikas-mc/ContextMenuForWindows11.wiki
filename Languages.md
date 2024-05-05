@@ -76,8 +76,11 @@ https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/available
 5. **Restart App**
 
 # Language List
-TODO
-Share translated json
+
+TODO Share translated json
+
+Samples 
+
 [en-US.json](https://github.com/ikas-mc/ContextMenuForWindows11/files/15213121/en-US.json)
 [zh-CN.json](https://github.com/ikas-mc/ContextMenuForWindows11/files/15212598/zh-CN.json)
 

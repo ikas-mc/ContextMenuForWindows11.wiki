@@ -1,5 +1,7 @@
 # Add custom languages
 
+current version only UI text is supported
+
 ## Export from app
 
 1. App Settings > App Language > Select First (en-US)

@@ -2,6 +2,9 @@
 
 ## Export from app
 
+1. App Settings > App Language > Select First (en-US)
+2. App Settings > App Language > Export
+
 en-US.json
 
 ```json

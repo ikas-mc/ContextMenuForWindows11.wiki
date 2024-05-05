@@ -1,23 +1,3 @@
-This app can add custom context menu for windows11   
-
-The custom menus use json files and stored in app's localdata folder
-
-## Manager UI
-### Left panel: Menu List
-- add button: add a menu
-- refresh button: refresh menus
-- open folder button:  open menu files folder
-- cache button: build and clean cache button 
-### Right Panel: Menu Details 
-
-- save button: save menu
-- delete button: delete menu
-- open file button: open menu config file
-- setting button: set custom menu title
-
-
-As shown in the picture, it adds a menu: Open the file with Notepad
-
 ## Variable 
 ```
  {path} file absolute path
@@ -101,11 +81,11 @@ right click on desktop (right click on the explorer left tree desktop : bug)
 right click on directory background
 
 
-## Multiple Files
+## Match Multiple Files
 
 Two modes are supported
-- EACH execute [exe] on each path_
-- JOIN execute [exe] only once_
+- EACH execute [exe] on each path
+- JOIN execute [exe] only once
 
 note:   
 **When [Multiple Files] is turned on, extension matching and folder matching are ignored**
@@ -135,34 +115,6 @@ Every path will be surrounded by quotes
 When multiple files are selected, the [Param] may be different   
 so, the [Param] can be overwritten here
 
-Typically:
-```
-single file: "{path}"
-multiple files: {path}
-```
-
-### Sample
-
-add files to 7z archive 
-
-```
-Exe:
-"C:\\Program Files\\7-Zip\\7zG.exe"
-
-Param:
-a -ad "{parent}\{name}.7z"   "{path}"
-
-[Multiple Files] Match Multiple Files:
-- JOIN
-
-[Multiple Files] Path Delimiter: (space!!!)
- 
-[Multiple Files] Param:
-a -ad "{parent}\files.7z" {path}
-
-```
-https://github.com/ikas-mc/ContextMenuForWindows11/blob/main/menuSample/15.add%20to%207z.json
-
 #### about path in Param
 
 First of all, when the path contains spaces,7z requires quoted path
@@ -181,23 +133,10 @@ cache is used to reduce the slow loading caused by file io
 ## Debug Helper
 use customeContextMenuDebug.exe to show param   
 see json:   
-https://github.com/ikas-mc/ContextMenuForWindows11/blob/dev-multiple/menuSample/16.debug.json
+https://github.com/ikas-mc/ContextMenuForWindows11/blob/main/menuSample/Debug%20Echo.json
 
 ## More Menu samples 
 https://github.com/ikas-mc/ContextMenuForWindows11/tree/main/menuSample
-
-
-## Menu Config File Sample
-```
-{
-    "title":"open with 7zFM",
-    "exe":"\"C:\\Program Files\\7-Zip\\7zFM.exe\"",
-    "param":"\"{path}\"",
-    "icon":"\"C:\\Program Files\\7-Zip\\7zFM.exe\",0",
-    "acceptExts":".zip .7z .rar .exe .iso",
-    "acceptDirectory": false
-}
-```
 
 ## Menu Config Files Folder
 ```

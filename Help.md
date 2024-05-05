@@ -1,11 +1,3 @@
-## Menu Title
-
-Menu title
-
-## Menu Order
-
-menu sorting
-
 ## Menu Icon
 
 - ### use icon from exe or dll

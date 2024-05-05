@@ -78,5 +78,6 @@ https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/available
 # Language List
 TODO
 Share translated json
-
+[en-US.json](https://github.com/ikas-mc/ContextMenuForWindows11/files/15213121/en-US.json)
 [zh-CN.json](https://github.com/ikas-mc/ContextMenuForWindows11/files/15212598/zh-CN.json)
+

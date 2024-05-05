@@ -61,8 +61,8 @@ Translate the value of json into Xx
 ```
 
 ### Language Json File Name
-en-US.json
-zh-CN.json
+
+en-US.json   
 https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/available-language-packs-for-windows?view=windows-11
 
 ## Add Language And Update Settings

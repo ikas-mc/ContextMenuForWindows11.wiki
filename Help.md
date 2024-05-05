@@ -1,21 +1,10 @@
-## Variable 
-```
- {path} file absolute path
- {parent} file parent
-
- #single file only 
- {name} file name 
- {nameNoExt} file name without extension, version >=5.0
- {extension} file extension, version >=5.0
-```
-
 ## Menu Title
 
 Menu title
 
 ## Menu Order
 
-For menu sorting
+menu sorting
 
 ## Menu Icon
 
@@ -32,6 +21,40 @@ https://support.microsoft.com/en-us/topic/cannot-change-the-default-folder-icons
 - ### use icon file
 ```
 "C:\Users\user\icons\icon.ico"
+
+```
+## Menu Exe
+
+The exe or script that needs to be executed
+```
+"C:\Program Files\7-Zip\7zFM.exe"
+```
+Environment variables are supported
+```
+"%LocalAppData%\Programs\Microsoft VS Code\Code.exe"
+```
+```
+powershell
+```
+
+## Menu Param
+
+The param template will be processed and passed to the [exe]
+
+```
+"{path}" 
+```
+If you right-click on the C:/Windows folder, the param will be "C:/Windows"
+
+### Supported variables
+```
+ {path} file absolute path
+ {parent} file parent
+
+ #single file only 
+ {name} file name 
+ {nameNoExt} file name without extension, version >=5.0
+ {extension} file extension, version >=5.0
 ```
 
 

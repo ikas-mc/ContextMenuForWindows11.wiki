@@ -32,7 +32,7 @@ en-US.json
 ### use ai 
 https://chat.openai.com/
 
-```
+```json
 {
   "commonOk": "Ok",
   "commonCancel": "Cancel",
@@ -44,21 +44,23 @@ https://chat.openai.com/
   "menuListRefreshTips": "Refresh Menus"
   ...
 }
-Translate the value of json into zh-CN
+Translate the value of json into xxx (your lang)
 
-=>
+```
 
+```json
 {
-  "menuListAdd": "添加",
-  "menuListAddTis": "添加菜单",
-  "menuListRefresh": "刷新",
-  "menuListRefreshTips": "刷新菜单",
-  "menuListOpenFolder": "打开文件夹",
-  "menuListOpenFolderTips": "打开菜单配置文件夹",
+  "menuListAdd": "xxx",
+  "menuListAddTis": "xxxxxx",
+  "menuListRefresh": "xxx",
+  "menuListRefreshTips": "xxx",
+  "menuListOpenFolder": "xxx",
+  "menuListOpenFolderTips": "xxx",
   ...
 }
 
 ```
+Save as xx-xx.json
 
 ### Language Json File Name
 

@@ -14,6 +14,7 @@ Welcome to the ContextMenuForWindows11 wiki!
 
 [Create Custom Package](https://github.com/ikas-mc/ContextMenuForWindows11/wiki/Create-Custom-Package)
 
+[Add custom languages](https://github.com/ikas-mc/ContextMenuForWindows11/wiki/Languages)
 
 ## Other
 

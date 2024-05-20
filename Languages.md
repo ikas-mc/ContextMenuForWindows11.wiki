@@ -1,5 +1,7 @@
 # Add custom languages
 
+export the default language, translate , import , select , restart
+
 current version only UI text is supported
 
 ## Export from app

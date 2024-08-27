@@ -10,8 +10,6 @@ Welcome to the ContextMenuForWindows11 wiki!
 
 [Debug](https://github.com/ikas-mc/ContextMenuForWindows11/wiki/Debug)
 
-[Languages](https://github.com/ikas-mc/ContextMenuForWindows11/wiki/Languages)
-
 [Create Custom Package](https://github.com/ikas-mc/ContextMenuForWindows11/wiki/Create-Custom-Package)
 
 [Add custom languages](https://github.com/ikas-mc/ContextMenuForWindows11/wiki/Languages)

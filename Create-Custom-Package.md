@@ -16,8 +16,8 @@ change all 1~5
 
 <Package >
 
-<!-- 1. Name : must be unique  -->	
-  <Identity  Name="852637cb-5c5e-4695-93cd-d2b0ca79f6de" Publisher="CN=x" Version="5.0.5.0" />
+<!-- 1. Name : uuid, must be unique  -->	
+  <Identity  Name="852637cb-5c5e-4695-93cd-d2b0ca79f6de" Publisher="CN=CMC-DEV" Version="5.0.5.0" />
 
   <Properties>
 <!-- 2. DisplayName PublisherDisplayName-->	
@@ -89,20 +89,26 @@ change all 1~5
 
 ### certificate for signing
 https://learn.microsoft.com/en-us/windows/msix/package/create-certificate-package-signing
-```powershell
 
+create certificate
+```powershell
 #-Subject "CN=CMC-DEV" 
 #-FriendlyName "cmc-dev"
 New-SelfSignedCertificate -Type Custom -Subject "CN=CMC-DEV" -KeyUsage DigitalSignature -FriendlyName "cmc-dev" -CertStoreLocation "Cert:\CurrentUser\My" -TextExtension @("2.5.29.37={text}1.3.6.1.5.5.7.3.3", "2.5.29.19={text}")
+```
 
-
+output
+```
 Thumbprint                                Subject
 ----------                                -------
 79F6CCA60D36A57C8672197D0DA0B6071A40AEB0  CN=CMC-DEV
+```
 
-# -String xxxxxxxxxx 
-# Cert:\CurrentUser\My\{Thumbprint}
-# -FilePath f:/test.pfx
+export certificate as pfx
+```powershell
+# -String xxxxxxxxxx password
+# -cert Cert:\CurrentUser\My\{Thumbprint} Thumbprint
+# -FilePath f:/test.pfx path
 $password = ConvertTo-SecureString -String xxxxxxxxxx -Force -AsPlainText
 Export-PfxCertificate -cert "Cert:\CurrentUser\My\79F6CCA60D36A57C8672197D0DA0B6071A40AEB0" -FilePath f:/test.pfx -Password $password
 

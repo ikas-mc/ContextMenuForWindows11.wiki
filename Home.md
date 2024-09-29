@@ -4,8 +4,6 @@ Welcome to the ContextMenuForWindows11 wiki!
 
 [Help](https://github.com/ikas-mc/ContextMenuForWindows11/wiki/Help)
 
-[帮助](https://github.com/ikas-mc/ContextMenuForWindows11/wiki/%E5%B8%AE%E5%8A%A9)
-
 ## Advanced
 
 [Debug](https://github.com/ikas-mc/ContextMenuForWindows11/wiki/Debug)

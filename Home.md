@@ -2,7 +2,9 @@ Welcome to the ContextMenuForWindows11 wiki!
 
 ## Basic
 
-[Help](https://github.com/ikas-mc/ContextMenuForWindows11/wiki/Help)
+[Help](https://github.com/ikas-mc/ContextMenuForWindows11/wiki/Help)   
+
+[How to install](https://github.com/ikas-mc/ContextMenuForWindows11/wiki/How-to-install)
 
 ## Advanced
 

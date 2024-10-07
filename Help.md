@@ -17,17 +17,40 @@ https://support.microsoft.com/en-us/topic/cannot-change-the-default-folder-icons
 ```
 ## Menu Exe
 
-The exe or script that needs to be executed
+### run exe or script
 ```
+# exe
 "C:\Program Files\7-Zip\7zFM.exe"
-```
-Environment variables are supported
-```
+
+# Environment variables are supported
 "%LocalAppData%\Programs\Microsoft VS Code\Code.exe"
+
+# script
+newFolder.bat
 ```
+
+### run store app 
 ```
-powershell
+# format
+shell:AppsFolder\<Package Name>_<Publisher ID>!<App ID>
+
+# For example: WindowsTerminal
+shell:AppsFolder\Microsoft.WindowsTerminal_8wekyb3d8bbwe!App
+
+# with parameters
+start "" shell:AppsFolder\Microsoft.WindowsTerminal_8wekyb3d8bbwe!App new-tab -p "cmd"
 ```
+### URI protocols (limited)
+```
+# simple
+"exe": "quick-look://",
+
+# with parameters
+"exe": "explorer",
+"param": "quick-look://\"{path}\"",
+
+```
+
 
 ## Menu Param
 
@@ -48,6 +71,7 @@ If you right-click on the C:/Windows folder, the param will be "C:/Windows"
  {nameNoExt} file name without extension, version >=5.0
  {extension} file extension, version >=5.0
 ```
+
 
 
 ## Match File

@@ -40,6 +40,7 @@ shell:AppsFolder\Microsoft.WindowsTerminal_8wekyb3d8bbwe!App
 # with parameters
 start "" shell:AppsFolder\Microsoft.WindowsTerminal_8wekyb3d8bbwe!App new-tab -p "cmd"
 ```
+
 ### URI protocols (limited)
 ```
 # simple

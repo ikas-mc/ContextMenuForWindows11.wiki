@@ -69,11 +69,10 @@ https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/available
 
 ## Add Language And Update Settings
 
-1. App Settings > App Language > Open Folder Button
-2. Copy language json to folder
-3. App Settings > App Language > Reload Button
-4. App Settings > App Language > Select
-5. **Restart App**
+1. App Settings > App Language> Import Language  or  App Settings > Data > Open Data Folder >Copy language json to folder 
+2. App Settings > App Language > Reload Button
+3. App Settings > App Language > Select
+4. **Restart App**
 
 # Language List
 

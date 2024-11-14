@@ -9,7 +9,7 @@
 
 ### Manual installation
 
-1. Import self-signed certificate,Open Cert, Import > Local Machine > Place all certificates in the following store > **Trusted People** > Finish
+1. Import self-signed certificate, Open Cert file, Import > **Local Machine** > Place all certificates in the following store > **Trusted People** > Finish
 
 2. Install all Dependencies/*.appx then Install app package
 

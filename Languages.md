@@ -46,7 +46,7 @@ en-US.json
 
 ## Translate language
 
-use AI to translate, translate manually
+Use AI to translate or Translate manually
 
 ### use ai example
 https://chat.openai.com/
@@ -90,7 +90,7 @@ https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/available
 
 # Manage All Languages 
 
-App Settings > Data > Open Data Folder , open languages folder
+App Settings > Data > Open Data Folder , Open languages folder
 
 
 

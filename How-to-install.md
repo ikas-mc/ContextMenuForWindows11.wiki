@@ -1,11 +1,11 @@
 
-## Windows store packages
+## Windows store 
 
 * <a href="https://apps.microsoft.com/detail/9PC7BZZ28G0X">Install from Windows store</a> (must for first time installtion)
 
 * Download 7061touchwp.CustomContextMenu_x_neutral_._m9vp3t2f55f5t.Msixbundle from Github release , then open and install
 
-## Other Release or Dev Packages
+## Release or Dev Packages
 
 ### Manual installation
 

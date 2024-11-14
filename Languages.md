@@ -74,7 +74,7 @@ https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/available
 3. App Settings > App Language > Select
 4. **Restart App**
 
-# Language List
+# Languages List
 
 Share or Downlaod language json
 

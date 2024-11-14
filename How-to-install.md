@@ -1,5 +1,5 @@
 
-## Windows store 
+## Windows Store Package
 
 * <a href="https://apps.microsoft.com/detail/9PC7BZZ28G0X">Install from Windows store</a> (must for first time installtion)
 

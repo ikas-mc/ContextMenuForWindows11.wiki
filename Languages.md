@@ -1,12 +1,29 @@
 # Add custom languages
 
-export the default language, translate , import , select , restart
+Download language files shared or export and translate the language file yourself
 
-current version only UI text is supported
+Current version only UI text is supported
+
+# Languages List
+
+Share or Downlaod language json
+
+https://github.com/ikas-mc/ContextMenuForWindows11/discussions/categories/languages
+
+
+# Import Language
+
+1. App Settings > App Language> Import Language  or  App Settings > Data > Open Data Folder >Copy language file to languages folder 
+2. App Settings > App Language > Reload Button
+3. App Settings > App Language > Select
+4. **Restart App**
+
+
+# Export and Translate Language
 
 ## Export from app
 
-1. App Settings > App Language > Select First (en-US)
+1. App Settings > App Language > Select language
 2. App Settings > App Language > Export
 
 en-US.json
@@ -67,22 +84,13 @@ Save as xx-xx.json
 en-US.json   
 https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/available-language-packs-for-windows?view=windows-11
 
-## Add Language And Update Settings
 
-1. App Settings > App Language> Import Language  or  App Settings > Data > Open Data Folder >Copy language file to languages folder 
-2. App Settings > App Language > Reload Button
-3. App Settings > App Language > Select
-4. **Restart App**
 
-## All Languages 
+# Manage All Languages 
 
 App Settings > Data > Open Data Folder , open languages folder
 
 
-# Languages List
 
-Share or Downlaod language json
-
-https://github.com/ikas-mc/ContextMenuForWindows11/discussions/categories/languages
 
 

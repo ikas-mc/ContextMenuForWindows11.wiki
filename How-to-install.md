@@ -7,6 +7,13 @@
 
 ## Other Release or Dev Packages
 
+### Manual installation
+
+1. Import self-signed certificate,Open Cert, Import > Local Machine > Place all certificates in the following store > **Trusted People** > Finish
+
+2. Install all Dependencies/*.appx then Install app package
+
+
 ### Use PowerShell Scripts (when **Install.ps1** exists)
 
 ```
@@ -14,12 +21,6 @@ Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 ./Install.ps1
 Set-ExecutionPolicy -ExecutionPolicy AllSigned -Scope CurrentUser
 ```
-
-### Manual installation
-
-1. Import self-signed certificate,Open Cert, Import > Local Machine > Place all certificates in the following store > **Trusted People** > Finish
-
-2. Install all Dependencies/.appx then Install app package
 
 
 

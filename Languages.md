@@ -46,7 +46,9 @@ en-US.json
 
 ## Translate language
 
-### use ai 
+use AI to translate, translate manually
+
+### use ai example
 https://chat.openai.com/
 
 ```json
@@ -81,9 +83,9 @@ Save as xx-xx.json
 
 ### Language Json File Name
 
-en-US.json   
-https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/available-language-packs-for-windows?view=windows-11
+File name must be **Language Tag** , for example: en-US.json
 
+https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/available-language-packs-for-windows?view=windows-11
 
 
 # Manage All Languages 

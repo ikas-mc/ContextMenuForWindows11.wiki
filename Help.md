@@ -1,93 +1,105 @@
+# Help
+
 ## Menu Icon
 
-- ### use icon from exe or dll
+### Use Icon from EXE or DLL
+
+To use an icon from an EXE or DLL file, specify the path and index number:
 
 ```
 "C:\Program Files\7-Zip\7zFM.exe",0
-
 C:\WINDOWS\System32\SHELL32.dll,196
 ```
-note:
-change a folder icon and open desktop.ini(hidden) in the folder to find the index number
-https://support.microsoft.com/en-us/topic/cannot-change-the-default-folder-icons-in-windows-explorer-db49e15d-d95a-bc68-9947-e3ec296f4514
-- ### use icon file
+
+> Note: Change a folder icon and open `desktop.ini` (hidden) in the folder to find the index number. More information can be found [here](https://support.microsoft.com/en-us/topic/cannot-change-the-default-folder-icons-in-windows-explorer-db49e15d-d95a-bc68-9947-e3ec296f4514).
+
+### Use Icon File
+
+To use an icon file, specify the path to the `.ico` file:
+
 ```
 "C:\Users\user\icons\icon.ico"
-
 ```
+
 ## Menu Exe
 
-### run exe or script
-```
-# exe
+### Run EXE or Script
+
+To run an executable or script, specify the path:
+
+```bash
+# EXE
 "C:\Program Files\7-Zip\7zFM.exe"
 
 # Environment variables are supported
 "%LocalAppData%\Programs\Microsoft VS Code\Code.exe"
 
-# script
+# Script
 newFolder.bat
 ```
 
-### run store app 
-```
-# format
+### Run Store App
+
+To run a store app, use the following format:
+
+```bash
+# Format
 shell:AppsFolder\<Package Name>_<Publisher ID>!<App ID>
 
-# For example: WindowsTerminal
+# Example: WindowsTerminal
 shell:AppsFolder\Microsoft.WindowsTerminal_8wekyb3d8bbwe!App
 
-# with parameters
+# With parameters
 start "" shell:AppsFolder\Microsoft.WindowsTerminal_8wekyb3d8bbwe!App new-tab -p "cmd"
 ```
 
-### URI protocols (limited)
-```
-# simple
+### URI Protocols (Limited)
+
+To use URI protocols, specify the `exe` and `param`:
+
+```bash
+# Simple
 "exe": "quick-look://",
 
-# with parameters
+# With parameters
 "exe": "explorer",
 "param": "quick-look://\"{path}\"",
-
 ```
-
 
 ## Menu Param
 
-The param template will be processed and passed to the [exe]
+The param template will be processed and passed to the [exe].
 
-```
-"{path}" 
-```
-If you right-click on the **"C:\test\MpDlpCmd.exe"** 
-```
-{path}                                 -->  C:\test\MpDlpCmd.exe
-"{path}"                               -->  "C:\test\MpDlpCmd.exe"
-cmd.exe /s /k pushd  "{path}"          -->  cmd.exe /s /k pushd  "C:\test\MpDlpCmd.exe"
-a -ad  "{parent}\{nameNoExt}.7z"  "{path}"  -->  a -ad  "C:\test\MpDlpCmd.7z"  "C:\test\MpDlpCmd"
+```bash
+"{path}"
 ```
 
-### Supported variables
+If you right-click on the C:\test\MpDlpCmd.exe 
 ```
- {path} file absolute path
- {parent} file parent
+{path}                                     --> C:\test\MpDlpCmd.exe
+"{path}"                                   --> "C:\test\MpDlpCmd.exe"
+cmd.exe /s /k pushd "{path}"               --> cmd.exe /s /k pushd "C:\test\MpDlpCmd.exe"
+a -ad "{parent}\{nameNoExt}.7z" "{path}"   --> a -ad "C:\test\MpDlpCmd.7z" "C:\test\MpDlpCmd"
+```
 
- #single file only 
- {name} file name 
- {nameNoExt} file name without extension, version >=5.0
- {extension} file extension, version >=5.0
+### Supported Variables
+```bash
+{path}: file absolute path
+{parent}: file parent path
+{name}: file name (single file only)
+{nameNoExt}: file name without extension (single file only, version >= 5.0)
+{extension}: file extension (single file only, version >= 5.0)
 ```
 
 ## Match File
 
 ### All (v5.0+)
 
-match all file (not folder)
+Match all files (not folders).
 
-### Extension Like (not recommended)
+### Extension Like (Not Recommended)
 
-contains file extension
+Contains file extension:
 
 ```
 *            --> all
@@ -95,16 +107,19 @@ contains file extension
 empty        --> all
 ```
 
-### Regex 
-- Regex for file name
+### Regex
+
+Regex for file name:
+
 ```
 .+?\.txt
 ```
-debug regex :https://regex101.com
+
+Debug regex: [regex101](https://regex101.com)
 
 ### Extension List (v5.0+)
 
-must use **|** as delimiter   
+Must use `|` as delimiter:
 
 ```
 .apkx|.apk   --> xxx.apkx or xxx.apk
@@ -113,76 +128,83 @@ must use **|** as delimiter
 
 ## Match Folder
 
-directory/desktop/directory background/drive (v5.5+)
+Directory/desktop/directory background/drive (v5.5+)
 
-### directory
-right click on directory only
-### desktop
-right click on desktop (right click on the explorer left tree desktop : bug)
-### background 
-right click on directory background
-### drive 
-right click on drive
+### Directory
 
+Right-click on directory only.
+
+### Desktop
+
+Right-click on desktop (right-click on the explorer left tree desktop: bug).
+
+### Background
+
+Right-click on directory background.
+
+### Drive
+
+Right-click on drive.
 
 ## Match Multiple Files
 
-Two modes are supported
-- EACH execute [exe] on each path
-- JOIN execute [exe] only once
+Two modes are supported:
+- EACH: Execute [exe] on each path.
+- JOIN: Execute [exe] only once.
 
-note:   
-**When [Multiple Files] is turned on, extension matching and folder matching are ignored**
+> Note: When [Multiple Files] is turned on, extension matching and folder matching are ignored.
 
-## Multiple Files EACH Mode 
-For each file,pass [param] to [exe], same as single file
+### Multiple Files EACH Mode
 
-## Multiple Files JOIN Mode 
+For each file, pass [param] to [exe], same as single file.
 
-All paths will be connected according to the configuration,then as {path}
-  
-### Path delimiter   
+### Multiple Files JOIN Mode
 
-If 2 files are selected: path1.txt path2.txt 
+All paths will be connected according to the configuration, then as {path}.
 
-``` 
-,      -->  "path1","path2" 
-:      -->  "path1":"path2" 
-','    -->  "path1"','"path2" 
+#### Path Delimiter
+
+If 2 files are selected: path1.txt path2.txt
+
 ```
-note:
-Every path will be **surrounded by quotes**
+,      --> "path1","path2"
+:      --> "path1":"path2"
+','    --> "path1"','"path2"
+```
 
-### Param
-When multiple files are selected, the [Param] may be different   
-so, the [Param] can be overwritten here
+> Note: Every path will be **surrounded by quotes**.
 
+#### Param
 
-``` 
+When multiple files are selected, the [Param] may be different. So, the [Param] can be overwritten here:
+
+```bash
 multipleParam: -noexit -Command Get-FileHash -LiteralPath \"{path}\" -Algorithm MD5 | format-list
 delimiter: \",\"
 ```
--->
 
-``` 
+Example:
+
+```bash
 -noexit -Command Get-FileHash -LiteralPath \""C:\Users\test\Desktop\tftpd32.ini"\",\""C:\Users\test\Desktop\run.bat"\" -Algorithm MD5 | format-list
-
 ```
 
 ## Menu Cache
-Menus load faster when cache is enabled, Turn it off and on again to reset the cache
 
+Menus load faster when cache is enabled. Turn it off and on again to reset the cache.
 
 ## Debug Helper
-use customeContextMenuDebug.exe to show param   
-see json:   
-https://github.com/ikas-mc/ContextMenuForWindows11/blob/main/menuSample/Debug%20Echo.json
 
-## More Menu samples 
-https://github.com/ikas-mc/ContextMenuForWindows11/tree/main/menuSample
+Use `customeContextMenuDebug.exe` to show param. See JSON: [Debug Echo](https://github.com/ikas-mc/ContextMenuForWindows11/blob/main/menuSample/Debug%20Echo.json).
+
+## More Menu Samples
+
+[Menu Samples](https://github.com/ikas-mc/ContextMenuForWindows11/tree/main/menuSample)
 
 ## Menu Config Files Folder
+
 ```
-C:\Users\yourname\AppData\Local\Packages\{appId}\LocalState\custom_commands   
+C:\Users\yourname\AppData\Local\Packages\{appId}\LocalState\custom_commands
 ```
+
 If you need to back up, just copy all the files here to a safe folder.

@@ -79,22 +79,20 @@ a -ad  "{parent}\{nameNoExt}.7z"  "{path}"  -->  a -ad  "C:\test\MpDlpCmd.7z"  "
  {extension} file extension, version >=5.0
 ```
 
-
-
 ## Match File
 
 ### All (v5.0+)
 
 match all file (not folder)
 
-### Extension Like 
+### Extension Like (not recommended)
 
 contains file extension
 
 ```
-*            : all
-.apkx .mapk  : xx.apk or xxx.apkx
-empty        : all
+*            --> all
+.apkx .mapk  --> xx.apk or xxx.apkx
+empty        --> all
 ```
 
 ### Regex 
@@ -106,18 +104,16 @@ debug regex :https://regex101.com
 
 ### Extension List (v5.0+)
 
-must use | as delimiter   
+must use **|** as delimiter   
 
 ```
-.apkx|.apk   : xxx.apkx or xxx.apk
-.cpp|.java   : xx.java or xx.cpp
+.apkx|.apk   --> xxx.apkx or xxx.apk
+.cpp|.java   --> xx.java or xx.cpp
 ```
 
 ## Match Folder
 
-match all directory(v1.0-v4.0)
-
-directory/desktop/directory background (v5.0+)
+directory/desktop/directory background/drive (v5.5+)
 
 ### directory
 right click on directory only
@@ -125,6 +121,8 @@ right click on directory only
 right click on desktop (right click on the explorer left tree desktop : bug)
 ### background 
 right click on directory background
+### drive 
+right click on drive
 
 
 ## Match Multiple Files
@@ -148,29 +146,31 @@ All paths will be connected according to the configuration,then as {path}
 If 2 files are selected: path1.txt path2.txt 
 
 ``` 
-delimiter: ,
-result path: "path1","path2" 
+,      -->  "path1","path2" 
+:      -->  "path1":"path2" 
+','    -->  "path1"','"path2" 
 ```
 note:
-Every path will be surrounded by quotes
+Every path will be **surrounded by quotes**
 
 ### Param
 When multiple files are selected, the [Param] may be different   
 so, the [Param] can be overwritten here
 
-#### about path in Param
 
-First of all, when the path contains spaces,7z requires quoted path
+``` 
+multipleParam: -noexit -Command Get-FileHash -LiteralPath \"{path}\" -Algorithm MD5 | format-list
+delimiter: \",\"
+```
+-->
 
-When only one file is selected, by default, the path will not be quoted, we must add quotes manually    
-Param: **"{path}"**
+``` 
+-noexit -Command Get-FileHash -LiteralPath \""C:\Users\test\Desktop\tftpd32.ini"\",\""C:\Users\test\Desktop\run.bat"\" -Algorithm MD5 | format-list
 
-When multiple files are selected, quotes are added to each path by default, we don't need to add quotes manually, we must override the [Param]       
-[Multiple Files] Param: **{path}**
+```
 
 ## Menu Cache
-cache is used to reduce the slow loading caused by file io
-?: see tip and cache time
+Menus load faster when cache is enabled, Turn it off and on again to reset the cache
 
 
 ## Debug Helper

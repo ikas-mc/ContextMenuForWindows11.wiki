@@ -60,7 +60,13 @@ The param template will be processed and passed to the [exe]
 ```
 "{path}" 
 ```
-If you right-click on the C:/Windows folder, the param will be "C:/Windows"
+If you right-click on the **"C:\test\MpDlpCmd.exe"** 
+```
+{path}                                 -->  C:\test\MpDlpCmd.exe
+"{path}"                               -->  "C:\test\MpDlpCmd.exe"
+cmd.exe /s /k pushd  "{path}"          -->  cmd.exe /s /k pushd  "C:\test\MpDlpCmd.exe"
+a -ad  "{parent}\{nameNoExt}.7z"  "{path}"  -->  a -ad  "C:\test\MpDlpCmd.7z"  "C:\test\MpDlpCmd"
+```
 
 ### Supported variables
 ```

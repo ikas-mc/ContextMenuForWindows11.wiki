@@ -189,6 +189,19 @@ Example:
 -noexit -Command Get-FileHash -LiteralPath \""C:\Users\test\Desktop\tftpd32.ini"\",\""C:\Users\test\Desktop\run.bat"\" -Algorithm MD5 | format-list
 ```
 
+
+## Menu Advanced config
+
+### Working Dictionary
+
+#### Supported Variables
+```bash
+
+{parent}: file parent path
+{path}: file name (single file only, version >= 5.7)
+
+```
+
 ## Menu Cache
 
 Menus load faster when cache is enabled. Turn it off and on again to reset the cache.

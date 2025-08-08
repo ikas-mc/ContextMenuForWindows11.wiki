@@ -8,7 +8,7 @@ Welcome to the ContextMenuForWindows11 wiki!
 
 ## Advanced
 
-[Debug](https://github.com/ikas-mc/ContextMenuForWindows11/wiki/Debug)
+[Debug Log](https://github.com/ikas-mc/ContextMenuForWindows11/wiki/Debug-Log)
 
 [Create Custom Package](https://github.com/ikas-mc/ContextMenuForWindows11/wiki/Create-Custom-Package)
 

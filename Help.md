@@ -89,6 +89,11 @@ a -ad "{parent}\{nameNoExt}.7z" "{path}"   --> a -ad "C:\test\MpDlpCmd.7z" "C:\t
 {name}: file name (single file only)
 {nameNoExt}: file name without extension (single file only, version >= 5.0)
 {extension}: file extension (single file only, version >= 5.0)
+
+{path0}:fitst file absolute path (multiple files,version >= 5.6)
+{name0}:fitst file name (multiple files,version >= 5.6)
+{nameNoExt0}:fitst  file name without extension (multiple files,version >= 5.6)
+{extension0}:fitst  file extension (multiple files,version >= 5.6)
 ```
 
 ## Match File
@@ -198,8 +203,7 @@ Example:
 ```bash
 
 {parent}: file parent path
-{path}: file name (single file only, version >= 5.7)
-
+{path0} fitst file absolute path (multiple files or single file,version >= 5.6,for test)  
 ```
 
 ## Menu Cache

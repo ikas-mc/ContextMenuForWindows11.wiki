@@ -6,6 +6,8 @@ Welcome to the ContextMenuForWindows11 wiki!
 
 [How to install](https://github.com/ikas-mc/ContextMenuForWindows11/wiki/How-to-install)
 
+[create menus using AI](https://github.com/ikas-mc/ContextMenuForWindows11/discussions/220)
+
 ## Advanced
 
 [Debug Log](https://github.com/ikas-mc/ContextMenuForWindows11/wiki/Debug-Log)

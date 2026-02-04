@@ -1,4 +1,8 @@
 # Help
+## AI
+
+Use AI to create menus, which makes it easier   
+https://github.com/ikas-mc/ContextMenuForWindows11/discussions/220
 
 ## Menu Icon
 

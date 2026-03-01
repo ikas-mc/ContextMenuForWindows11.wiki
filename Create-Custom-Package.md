@@ -77,7 +77,7 @@ Export-PfxCertificate -cert "Cert:\CurrentUser\My\79F6CCA60D36A57C8672197D0DA0B6
 
   <Applications>
     <Application Id="App">
-<!-- 3. DisplayName PublisherDisplayName -->	
+<!-- 3. App Display Name -->	
       <uap:VisualElements
         DisplayName="Custom Context Menu (Any)"
         Description="Custom Context Menu (Any) For Win11"

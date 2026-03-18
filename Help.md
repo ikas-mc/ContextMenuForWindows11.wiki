@@ -183,13 +183,31 @@ If 2 files are selected: path1.txt path2.txt
 
 > Note: Every path will be **surrounded by quotes**.
 
-#### Param
+#### ParamForMultipleFiles
 
-When multiple files are selected, the [Param] may be different. So, the [Param] can be overwritten here:
+When multi-file is enabled, the [param] above might not meet the needs, so you can use this [ParamForMultipleFiles] instead.
 
-```bash
-multipleParam: -noexit -Command Get-FileHash -LiteralPath \"{path}\" -Algorithm MD5 | format-list
-delimiter: \",\"
+Different programs support different multi-file parameter formats, this is used to configure special parameters for multiple files.
+
+When used together with Path Delimiter, it can support more complex formats.
+
+```json
+{
+  "title": "Calculate MD5 By PowerShell",
+  "index": 3,
+  "exe": "powershell",
+  "param": "-noexit -Command Get-FileHash -LiteralPath \\\"{path}\\\" -Algorithm MD5 | format-list",
+  "icon": "\"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\",0",
+  "acceptDirectoryFlag": 0,
+  "acceptFileFlag": 1,
+  "acceptExts": "*",
+  "acceptFileRegex": "",
+  "acceptMultipleFilesFlag": 2,
+  "pathDelimiter": "\\\",\\\"",
+  "paramForMultipleFiles": "-noexit -Command Get-FileHash -LiteralPath \\\"{path}\\\" -Algorithm MD5 | format-list",
+  "showWindowFlag": 0,
+  "workingDirectory": ""
+}
 ```
 
 Example:

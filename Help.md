@@ -191,27 +191,15 @@ Different programs support different multi-file parameter formats, this is used 
 
 When used together with Path Delimiter, it can support more complex formats.
 
+Example:
 ```json
 {
-  "title": "Calculate MD5 By PowerShell",
-  "index": 3,
-  "exe": "powershell",
   "param": "-noexit -Command Get-FileHash -LiteralPath \\\"{path}\\\" -Algorithm MD5 | format-list",
-  "icon": "\"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\",0",
-  "acceptDirectoryFlag": 0,
-  "acceptFileFlag": 1,
-  "acceptExts": "*",
-  "acceptFileRegex": "",
-  "acceptMultipleFilesFlag": 2,
   "pathDelimiter": "\\\",\\\"",
   "paramForMultipleFiles": "-noexit -Command Get-FileHash -LiteralPath \\\"{path}\\\" -Algorithm MD5 | format-list",
-  "showWindowFlag": 0,
-  "workingDirectory": ""
 }
 ```
-
-Example:
-
+result:
 ```bash
 -noexit -Command Get-FileHash -LiteralPath \""C:\Users\test\Desktop\tftpd32.ini"\",\""C:\Users\test\Desktop\run.bat"\" -Algorithm MD5 | format-list
 ```

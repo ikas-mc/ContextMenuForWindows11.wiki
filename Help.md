@@ -161,7 +161,8 @@ Two modes are supported:
 - EACH: Execute [exe] on each path.
 - JOIN: Execute [exe] only once.
 
-> Note: When [Multiple Files] is turned on, extension matching and folder matching are ignored.
+> Note: When [Multiple Files] is turned on, extension matching and folder matching are ignored. (< 5.8)
+
 
 ### Multiple Files EACH Mode
 
@@ -169,17 +170,21 @@ For each file, pass [param] to [exe], same as single file.
 
 ### Multiple Files JOIN Mode
 
-All paths will be connected according to the configuration, then as {path}.
+All paths will be joined with the 'Path Delimiter' and then as a single value for the {path} variable.
 
 #### Path Delimiter
 
 If 2 files are selected: path1.txt path2.txt
 
-```
-,      --> "path1","path2"
-:      --> "path1":"path2"
-','    --> "path1"','"path2"
-```
+|File|Param|Path Delimiter|Multiple Param|Result|
+|-|-|-|-|-|
+|path1.txt path2.txt|{path}|,||"path1.txt","path2.txt"|
+|path1.txt path2.txt|"{path}"|,||""path1.txt","path2.txt""|
+|path1.txt path2.txt|{path}|,|{path}|"path1.txt","path2.txt"|
+|path1.txt path2.txt|"{path}"|,|{path}|"path1.txt","path2.txt"|
+|path1.txt path2.txt|"{path}"|,|'{path}'|'"path1.txt","path2.txt"'|
+|path1.txt path2.txt|{path}|','|'{path}'|'"path1.txt"','"path2.txt"'|
+
 
 > Note: Every path will be **surrounded by quotes**.
 

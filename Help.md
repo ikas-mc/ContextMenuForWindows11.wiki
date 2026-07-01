@@ -172,9 +172,9 @@ For each file, pass [param] to [exe], same as single file.
 
 All paths will be joined with the 'Path Delimiter' and then as a single value for the {path} variable.
 
-#### Path Delimiter
-
-If 2 files are selected: path1.txt path2.txt
+#### Path Delimiter  
+#### ParamForMultipleFiles   
+When multi-file is enabled, the [param] above might not meet the needs, so you can use this [ParamForMultipleFiles] instead.
 
 |File|Param|Path Delimiter|Multiple Param|Result|
 |-|-|-|-|-|
@@ -188,26 +188,9 @@ If 2 files are selected: path1.txt path2.txt
 
 > Note: Every path will be **surrounded by quotes**.
 
-#### ParamForMultipleFiles
 
-When multi-file is enabled, the [param] above might not meet the needs, so you can use this [ParamForMultipleFiles] instead.
 
-Different programs support different multi-file parameter formats, this is used to configure special parameters for multiple files.
 
-When used together with Path Delimiter, it can support more complex formats.
-
-Example:
-```json
-{
-  "param": "-noexit -Command Get-FileHash -LiteralPath \\\"{path}\\\" -Algorithm MD5 | format-list",
-  "pathDelimiter": "\\\",\\\"",
-  "paramForMultipleFiles": "-noexit -Command Get-FileHash -LiteralPath \\\"{path}\\\" -Algorithm MD5 | format-list",
-}
-```
-result:
-```bash
--noexit -Command Get-FileHash -LiteralPath \""C:\Users\test\Desktop\tftpd32.ini"\",\""C:\Users\test\Desktop\run.bat"\" -Algorithm MD5 | format-list
-```
 
 
 ## Menu Advanced config
